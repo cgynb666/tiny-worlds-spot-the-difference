@@ -18,7 +18,7 @@ Download [game/index.html](game/index.html) and open it in a browser. All 56 dif
 - Round times decrease from 130 to 85 seconds. Each find earns 100 points. Finish to earn five points per remaining second and 50 per unused hint.
 - Finish for one star. Keep at least one hint and 15% of the time for two. Keep every hint, at least 40% of the time and make at most one miss for three. The browser saves your best stars, best score and sound setting when local storage is available.
 
-![Eight playable worlds and their best star ratings](screenshots/04-worlds.jpg)
+![Eight playable worlds and their best star ratings](docs/worlds.jpg)
 
 ## Reproduce the local dossier
 
