@@ -1,0 +1,6 @@
+/out/
+*.dpapi
+*.bundle
+*.tar.gz
+.env*
+*keypair*.json
