@@ -47,3 +47,5 @@ Each world has one drawing function and seven independent switches. Both picture
 ## License
 
 [MIT](LICENSE)
+
+SPDX-License-Identifier: MIT
